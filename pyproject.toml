@@ -1,0 +1,13 @@
+[project]
+name = "macro"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "captchacracker==0.0.7",
+    "numpy>=2.4.4",
+    "pillow>=12.1.1",
+    "pyautogui==0.9.54",
+    "pyscreenshot==3.1",
+    "tensorflow==2.21.0",
+]
