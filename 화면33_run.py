@@ -218,15 +218,18 @@ class MacroController:
         pyautogui.click(button="left", clicks=2, interval=0.05)
 
         # 평일 시간 선택
-        pyautogui.press("PageDown")
-        pyautogui.moveTo(965, 440, 0.2, pyautogui.easeOutQuad)
+        #pyautogui.press("PageDown")
+        pyautogui.moveTo(965, 720, 0.2, pyautogui.easeOutQuad)
+        #pyautogui.moveTo(965, 440, 0.2, pyautogui.easeOutQuad)
+        
         pyautogui.click(button="left")
         pyautogui.sleep(0.3)
         pyautogui.press("TAB")
         pyautogui.press("Enter")
 
         # 일반 라이트 선택
-        pyautogui.moveTo(1000, 560 + add_week, 0.3, pyautogui.easeOutQuad)
+        pyautogui.moveTo(1000, 540 + add_week, 0.3, pyautogui.easeOutQuad)
+        #pyautogui.moveTo(1000, 560 + add_week, 0.3, pyautogui.easeOutQuad)
         pyautogui.click(button="left", clicks=1)
         pyautogui.press("TAB")
         pyautogui.press("Enter")
@@ -318,11 +321,11 @@ def main():
     weeks = 6
     login_x = 820  # 로그인 X 좌표
     login_y = 430  # 로그인 Y 좌표 15씩
-    date_x = 890#920  # 날짜 X 좌표
+    date_x = 860#920  # 날짜 X 좌표
     date_y = 460  # 날짜 Y 좌표 20씩
     config = MacroConfig(weeks=weeks)
     # 시작 시간 설정
-    start_time = datetime.datetime(2025, 12, 9, 6, 0, 0, 000000)
+    start_time = datetime.datetime(2026, 4, 20, 6, 0, 0, 000000)
     # 매크로 컨트롤러 생성 및 실행
     controller = MacroController(config, login_x, login_y, date_x, date_y)
     controller.run_macro(start_time, weeks=weeks, next_month=False, test=True)
